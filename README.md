@@ -1,6 +1,6 @@
-<h2 align="left">:wave: Hi! I'm Chau Minh Quan (also known as Qan)</h2>
+<h2 align="left">Hi! I'm Chau Minh Quan (also known as Qan)</h2>
 <p>I do Security/DevOps Engineering things</p>
-<p>An undergraduate student (Second year) at <b>Vietnamese - German University</b></p>
+<p>An undergraduate student (Third year) at <b>Vietnamese - German University</b></p>
 <p align="left">
    <a href="https://github.com/CallMeQan">
    <img src="https://komarev.com/ghpvc/?username=CallMeQan&label=Profile%20Visits&color=blue&style=for-the-badge"/>
@@ -18,33 +18,8 @@
    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Badge"/>
    </a>
 </p>
-<table border="0">
-   <tr>
-      <td>
-         <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CallMeQan&theme=dracula" alt="Top Langs" height="195px" />
-      </td>
-      <td>
-         <img src="https://github-readme-stats.vercel.app/api?username=CallMeQan&show_icons=true&theme=dracula" alt="GitHub stats" height="195px" />
-      </td>
-   </tr>
-</table>
 <h2>Skills</h2>
-<img src="https://skillicons.dev/icons?i=python,cloudflare,aws,linux,go,cpp,docker,typescript" />
-
-<table border="0">
-   <tr>
-      <td>
-         <a href="https://codeforces.com/profile/Qan">
-         <img src="https://codeforces-readme-stats.vercel.app/api/card?username=Qan&theme=github_dark&disable_animations=false&show_icons=true&force_username=true" alt="Codeforces Stats" height="200px" />
-         </a>
-      </td>
-      <td>
-         <a href="https://leetcode.com/u/CallMeQan/">
-         <img src="https://leetcard.jacoblin.cool/CallMeQan?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" height="200px" />
-         </a>
-      </td>
-   </tr>
-</table>
+<img src="https://skillicons.dev/icons?i=python,cloudflare,aws,linux,go,docker,bash" />
 <h2>My Project</h2>
 <a href="https://github.com/CallMeQan/yayda">
    <img src="https://github-readme-stats.vercel.app/api/pin/?username=CallMeQan&repo=yayda"/>
